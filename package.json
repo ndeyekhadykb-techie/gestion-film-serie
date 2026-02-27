@@ -2,7 +2,7 @@
   "name": "gestionfilmserie",
   "version": "1.0.0",
   "description": "API Rest gestion de films  with nodejs",
-  "type":"module",
+  "type": "module",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -19,10 +19,11 @@
   "author": "Khady ",
   "license": "ISC",
   "devDependencies": {
-    "nodemon": "^3.1.11"
+    "nodemon": "^3.1.14"
   },
   "dependencies": {
-    "dotenv": "^17.2.3",
-    "express": "^5.2.1"
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.3"
   }
 }
